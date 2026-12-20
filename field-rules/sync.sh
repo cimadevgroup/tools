@@ -30,6 +30,7 @@ REPOS=(
   "paginas-consultorio|cima/paginas-consultorio|public|field_rules phone_input|js"
   "base-server|base/base-server|worker|field_rules field_format role_fields|mjs"
   "base-desktop|base/base-desktop|modules|field_rules field_format role_fields phone_input|js"
+  "control|modular-mango/control|web/modules|field_rules field_format phone_input|js"
 )
 glob_of() { case "$1" in field_rules) echo FieldRules;; field_format) echo FieldFormat;; role_fields) echo RoleFields;; phone_input) echo PhoneInput;; date_field) echo CimaDateField;; date_time_field) echo CimaDateTimeField;; esac; }
 sha_of() { shasum -a 256 "$HERE/$1.js" | cut -d' ' -f1; }
@@ -71,6 +72,7 @@ for entry in "${REPOS[@]}"; do
       case " $want " in *" $f "*) ;; *) note "FUERA DE LISTA $name/$f (copia no declarada en sync.sh)";; esac
     done < <(git -C "$root" ls-files | { [ "$name" = cima-patient ] && grep -vE '^vc/' || cat; } | grep -E '(^|/)(field_rules|field_format|role_fields|phone_input|date_field|date_time_field)\.m?js$')   # cima-patient/vc/ = copia del BUILD de myvitalcase (su fuente es el repo myvitalcase, ya declarado arriba): no cuenta como copia suelta
   fi
+  [ "$name" = control ] && continue   # Control gets the copies only: no CAMPOS block in its guide and no git hook
   # bloque de CLAUDE.md
   cm="$root/CLAUDE.md"
   if [ "$MODE" = check ]; then
