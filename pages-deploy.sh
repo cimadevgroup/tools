@@ -16,7 +16,7 @@ DRY="${2:-}"
 # proyecto de Pages -> repo local. Los que no estan aqui no se publican con esto.
 case "$PROJECT" in
   cima-movil)   REPO="cima/cima-mobile"   ; DOMAIN="m.appcima.com"       ;;
-  cima-lite)    REPO="archivo/cima-lite"    ; DOMAIN="lite.appcima.com"    ;;
+  cima-lite)    REPO="cima/cima-archive/cima-lite"    ; DOMAIN="lite.appcima.com"    ;;
   cima-patient) REPO="cima/cima-patient" ; DOMAIN="patient.appcima.com" ;;
   cima-viewer)  REPO="cima/cima-viewer"  ; DOMAIN="viewer.appcima.com"  ;;
   cima-verify)  REPO="cima/cima-verify"  ; DOMAIN="verify.appcima.com"  ;;
