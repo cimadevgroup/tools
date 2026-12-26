@@ -16,7 +16,7 @@ Necesita Python 3 de macOS (`/usr/bin/python3`; si falta: `xcode-select --instal
 
 ## Cómo se usa
 
-Carpeta de fábrica: `~/Documents/cima/cima-content/Para publicar` (se cambia en BASE › Contenido › Carpeta).
+Carpeta de fábrica: `~/Library/Application Support/contenido-carpeta/files/Para publicar`, que se ve en `~/Documents/cima/cima-content` (un enlace: macOS no deja que un programa de fondo abra Documentos) (se cambia en BASE › Contenido › Carpeta).
 
 | Subcarpeta | Destino |
 |---|---|

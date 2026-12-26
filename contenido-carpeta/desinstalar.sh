@@ -4,5 +4,7 @@
 LABEL="com.modularmango.contenido-carpeta"
 launchctl bootout "gui/$(id -u)/$LABEL" 2>/dev/null || true
 rm -f "$HOME/Library/LaunchAgents/$LABEL.plist"
-rm -rf "$HOME/Library/Application Support/contenido-carpeta"
+# The real content folder is `files/`, inside the program's folder: only the program's own files are removed.
+APP="$HOME/Library/Application Support/contenido-carpeta"
+rm -f "$APP/contenido_carpeta.py" "$APP/estado.json" "$APP/pasada.lock" "$APP/token.json"
 echo "Detenido. La carpeta de contenido y el registro (~/Library/Logs/contenido-carpeta.log) se quedan."

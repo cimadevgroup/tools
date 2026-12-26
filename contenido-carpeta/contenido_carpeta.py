@@ -419,7 +419,7 @@ def main():
     cfg, labels = F.get('folder') or {}, F.get('networks') or {}
     if os.environ.get('CONTENIDO_RUTA'):   # solo para pruebas: otra carpeta sin tocar la de BASE
         cfg['ruta'] = os.environ['CONTENIDO_RUTA']
-    root = os.path.expanduser(cfg.get('ruta') or '~/Documents/cima/cima-content/Para publicar')
+    root = os.path.expanduser(cfg.get('ruta') or '~/Library/Application Support/contenido-carpeta/files/Para publicar')
     if cfg.get('activa', True):
         try:
             os.makedirs(root, exist_ok=True)

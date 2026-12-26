@@ -29,9 +29,9 @@ sys.path.insert(0, os.path.expanduser('~/Library/Application Support/contenido-c
 import contenido_carpeta as c
 try:
     F = c.Base().call('GET', '/admin/social/folder')
-    print(os.path.expanduser((F.get('folder') or {}).get('ruta') or '~/Documents/cima/cima-content/Para publicar'))
+    print(os.path.expanduser((F.get('folder') or {}).get('ruta') or '~/Library/Application Support/contenido-carpeta/files/Para publicar'))
 except Exception:
-    print(os.path.expanduser('~/Documents/cima/cima-content/Para publicar'))
+    print(os.path.expanduser('~/Library/Application Support/contenido-carpeta/files/Para publicar'))
 EOF
 )"
 mkdir -p "$RUTA"
