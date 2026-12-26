@@ -1,6 +1,6 @@
 #!/bin/bash
 # Instala «contenido-carpeta» en esta Mac (de3222): la carpeta que sube videos e imágenes sola a BASE › Contenido.
-# Uso: bash ~/Documents/dev/modular-mango/tools/contenido-carpeta/instalar.sh
+# Uso: bash ~/Documents/modular-mango/tools/contenido-carpeta/instalar.sh
 # Se puede repetir sin problema (actualiza el programa y vuelve a arrancarlo).
 set -euo pipefail
 
@@ -29,9 +29,9 @@ sys.path.insert(0, os.path.expanduser('~/Library/Application Support/contenido-c
 import contenido_carpeta as c
 try:
     F = c.Base().call('GET', '/admin/social/folder')
-    print(os.path.expanduser((F.get('folder') or {}).get('ruta') or '~/CIMA Contenido/Para publicar'))
+    print(os.path.expanduser((F.get('folder') or {}).get('ruta') or '~/Documents/cima/cima-content/Para publicar'))
 except Exception:
-    print(os.path.expanduser('~/CIMA Contenido/Para publicar'))
+    print(os.path.expanduser('~/Documents/cima/cima-content/Para publicar'))
 EOF
 )"
 mkdir -p "$RUTA"

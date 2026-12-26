@@ -8,7 +8,7 @@ Contenido como borrador con esos destinos ya marcados (o en la cola, si así se 
 ## Instalar (una sola vez)
 
 ```bash
-bash ~/Documents/dev/modular-mango/tools/contenido-carpeta/instalar.sh
+bash ~/Documents/modular-mango/tools/contenido-carpeta/instalar.sh
 ```
 
 Necesita Python 3 de macOS (`/usr/bin/python3`; si falta: `xcode-select --install`) y la llave del agente en
@@ -16,7 +16,7 @@ Necesita Python 3 de macOS (`/usr/bin/python3`; si falta: `xcode-select --instal
 
 ## Cómo se usa
 
-Carpeta de fábrica: `~/CIMA Contenido/Para publicar` (se cambia en BASE › Contenido › Carpeta).
+Carpeta de fábrica: `~/Documents/cima/cima-content/Para publicar` (se cambia en BASE › Contenido › Carpeta).
 
 | Subcarpeta | Destino |
 |---|---|
