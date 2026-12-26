@@ -66,7 +66,8 @@ if [ "$DRY" = "--dry-run" ]; then
   exit 0
 fi
 
-npx --yes wrangler pages deploy "$STAGE" --project-name "$PROJECT" --branch main --commit-dirty=true
+npx --yes wrangler pages deploy "$STAGE" --project-name "$PROJECT" --branch main --commit-dirty=true \
+  --commit-hash "$(git -C "$SRC" rev-parse HEAD)" --commit-message "$(git -C "$SRC" describe --tags --always)"
 
 echo
 echo "Verificacion en vivo de $DOMAIN (cache-buster para no leer una copia vieja):"
